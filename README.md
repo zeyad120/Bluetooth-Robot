@@ -11,6 +11,7 @@ The system is designed to demonstrate the integration between hardware and softw
 - Real-time command execution
 - Easy-to-use interface
 - Lightweight and efficient design
+- you can download the app that controls the robot by open that link https://apps.apple.com/us/app/ble-controller-arduino-esp32/id6754522781
 
 ## Technologies Used
 - C++
